@@ -1,9 +1,8 @@
-<title>Portfolio Développeur</title>
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Baye Mor Sall · Portfolio</title>
 <meta name="claude:viewport-fit-sides" content="cover">
-<meta name="claude:search" content="Portfolio d'un développeur IA et web, avec des projets d'applications mobiles Flutter et Android, de sites WordPress et d'un site vitrine. Présente les projets avec leur statut réel, les compétences et les moyens de contact. Thème sombre bleu nuit et turquoise.">
+<meta name="claude:search" content="Portfolio de Baye Mor Sall, ingénieur en intelligence artificielle et développeur web et mobile au Sénégal. Expérience en étalonnage de compteurs prépayés, cofondateur de STE-INNOVATION, applications mobiles Flutter, sites WordPress, NLP, télédétection et SIG. Thème sombre bleu nuit et turquoise.">
 <style>
-/* Dark navy and teal, matching the STE-INNOVATION identity.
-   One column of bands; project cards in a responsive grid. */
 :root {
   --bg: #0d1a2b;
   --bg-2: #132338;
@@ -43,50 +42,45 @@ a { color: inherit; }
 .band.alt { background: var(--bg-2); }
 
 .eyebrow {
-  font-size: 0.78rem;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
-  color: var(--accent);
-  font-weight: 600;
-  margin: 0 0 12px;
+  font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase;
+  color: var(--accent); font-weight: 600; margin: 0 0 12px;
 }
 h1, h2, h3 { font-family: var(--display); font-weight: 600; line-height: 1.15; text-wrap: balance; margin: 0; }
 h1 { font-size: clamp(2.2rem, 6vw, 3.8rem); letter-spacing: -0.01em; margin-bottom: 16px; }
 h2 { font-size: clamp(1.8rem, 3.6vw, 2.5rem); margin-bottom: 12px; }
-h3 { font-size: 1.3rem; margin-bottom: 8px; }
-.lead { color: var(--muted); font-size: 1.08rem; max-width: 60ch; margin: 0; }
+h3 { font-size: 1.25rem; margin-bottom: 6px; }
+.lead { color: var(--muted); font-size: 1.05rem; max-width: 62ch; margin: 0; }
 
-/* Header */
 .top {
-  position: sticky;
-  top: env(safe-area-inset-top, 0px);
-  z-index: 5;
-  background: rgba(13, 26, 43, 0.92);
-  backdrop-filter: blur(8px);
+  position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5;
+  background: rgba(13, 26, 43, 0.92); backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--line);
 }
 .top .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; }
 .top .brand { font-family: var(--display); font-weight: 600; text-decoration: none; }
-.top nav { display: flex; gap: 18px; font-size: 0.92rem; }
+.top nav { display: flex; gap: 18px; font-size: 0.92rem; flex-wrap: wrap; }
 .top nav a { text-decoration: none; color: var(--muted); }
 .top nav a:hover { color: var(--fg); }
 
-/* Hero */
 .hero { padding-block: clamp(64px, 12vw, 120px) clamp(48px, 8vw, 80px); }
 .hero .role { color: var(--accent); font-weight: 600; margin: 0 0 20px; font-size: 1.05rem; }
 .hero .lead { margin-bottom: 28px; }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
-.chips li {
-  font-size: 0.8rem; padding: 6px 12px; border-radius: 999px;
-  border: 1px solid var(--line); color: var(--muted);
-}
+.chips li { font-size: 0.8rem; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); }
 .btn {
   display: inline-flex; align-items: center; justify-content: center;
   min-height: 46px; padding: 10px 20px; border-radius: 10px;
-  background: var(--accent); color: var(--accent-ink);
-  font-weight: 600; text-decoration: none; margin-top: 28px;
+  background: var(--accent); color: var(--accent-ink); font-weight: 600; text-decoration: none; margin-top: 28px;
 }
 .btn:hover { filter: brightness(1.06); }
+
+/* Experience */
+.jobs { display: grid; gap: 18px; margin-top: 40px; }
+.job { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 26px; min-width: 0; }
+.job .when { color: var(--accent); font-size: 0.9rem; font-weight: 600; margin: 0 0 4px; }
+.job .org { color: var(--muted); margin: 0 0 14px; }
+.job ul { margin: 0; padding-left: 18px; color: var(--muted); }
+.job li { margin-bottom: 6px; }
 
 /* Projects */
 .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 20px; margin-top: 40px; }
@@ -94,62 +88,52 @@ h3 { font-size: 1.3rem; margin-bottom: 8px; }
   background: var(--card); border: 1px solid var(--line); border-radius: 16px;
   overflow: hidden; display: flex; flex-direction: column; min-width: 0;
 }
-.shot {
-  aspect-ratio: 16 / 10;
-  background: linear-gradient(135deg, #1d3652, #0f2236);
-  border-bottom: 1px solid var(--line);
-  display: grid; place-items: center;
-  color: var(--muted); font-size: 0.85rem; text-align: center; padding: 16px;
-}
-.shot.teal { background: linear-gradient(135deg, #15453f, #0d2a27); }
-.shot-img { aspect-ratio: 4 / 5; padding: 0; background: #0b1624; display: block; }
+.shot-img { aspect-ratio: 4 / 5; background: #0b1624; }
 .shot-img img { width: 100%; height: 100%; object-fit: cover; object-position: top center; }
 .shots3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; background: #0b1624; padding: 4px; }
 .shots3 img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; object-position: top center; border-radius: 6px; }
-.shot.warm { background: linear-gradient(135deg, #4a3d22, #2a2414); }
-.shot.violet { background: linear-gradient(135deg, #33284f, #1d1730); }
+.shot-text {
+  aspect-ratio: 16 / 10;
+  background: linear-gradient(135deg, #1d3652, #0f2236);
+  border-bottom: 1px solid var(--line);
+  display: grid; place-items: center; padding: 16px;
+  font-family: var(--display); font-size: 1.6rem; color: var(--accent); text-align: center;
+}
 .project .body { padding: 22px; display: grid; gap: 12px; flex: 1; }
 .project p { margin: 0; color: var(--muted); font-size: 0.95rem; }
 .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
-.tag {
-  font-size: 0.75rem; padding: 4px 10px; border-radius: 999px;
-  background: #0f2236; border: 1px solid var(--line); color: var(--muted);
-}
+.tag { font-size: 0.75rem; padding: 4px 10px; border-radius: 999px; background: #0f2236; border: 1px solid var(--line); color: var(--muted); }
 .status { font-size: 0.75rem; font-weight: 600; padding: 4px 10px; border-radius: 999px; }
 .status.live { background: #163d37; color: #7fe3d6; }
 .status.wip { background: #3a2f16; color: var(--warm); }
-.status.todo { background: #2a2f3a; color: var(--muted); }
-.todo-note { font-size: 0.85rem; color: var(--warm); border-top: 1px dashed var(--line); padding-top: 10px; margin: 0; }
 
 /* Skills */
-.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 18px; margin-top: 40px; }
+.skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; margin-top: 40px; }
 .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 24px; min-width: 0; }
 .card ul { margin: 0; padding-left: 18px; color: var(--muted); }
 .card li { margin-bottom: 6px; }
+.edu { display: grid; gap: 14px; margin-top: 20px; }
+.edu div { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; }
+.edu p { margin: 6px 0 0; color: var(--muted); }
 
 /* Contact */
 .contact-box { display: grid; gap: 14px; margin-top: 28px; }
-.contact-box div {
-  background: var(--card); border: 1px solid var(--line); border-radius: 12px;
-  padding: 14px 18px; min-width: 0;
-}
+.contact-box div { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; min-width: 0; }
 .contact-box span { display: block; font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); }
 .contact-box b { font-weight: 600; overflow-wrap: anywhere; }
-.placeholder { color: var(--warm); }
 
 footer { border-top: 1px solid var(--line); padding-block: 24px; color: var(--muted); font-size: 0.88rem; }
 footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; }
 
-@media (max-width: 640px) {
-  .top nav { display: none; }
-}
+@media (max-width: 640px) { .top nav { display: none; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 
 <header class="top">
   <div class="wrap">
-    <a class="brand" href="#accueil">Mon portfolio</a>
+    <a class="brand" href="#accueil">Baye Mor Sall</a>
     <nav aria-label="Navigation principale">
+      <a href="#experience">Expérience</a>
       <a href="#projets">Projets</a>
       <a href="#competences">Compétences</a>
       <a href="#contact">Contact</a>
@@ -163,208 +147,207 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
       <p class="eyebrow">Portfolio</p>
       <h1>Baye Mor Sall</h1>
       <p class="role">Ingénieur en intelligence artificielle · Développeur web et mobile</p>
-      <p class="lead">Diplômé du Master en Intelligence Artificielle (UNCHK, 2024). Je conçois des sites WordPress, des applications mobiles Flutter et Android, et des outils qui simplifient le travail des entreprises.</p>
+      <p class="lead">Diplômé du Master en Intelligence Artificielle (UNCHK, 2024). Je conçois des applications mobiles, des sites WordPress et des outils d'IA et de données pour les entreprises, de la collecte sur le terrain jusqu'à l'application finale.</p>
       <ul class="chips">
         <li>Flutter</li>
-        <li>Android Studio</li>
         <li>WordPress &amp; WooCommerce</li>
-        <li>IA &amp; Python</li>
-        <li>HTML / CSS</li>
+        <li>Machine Learning &amp; NLP</li>
+        <li>Télédétection &amp; SIG</li>
+        <li>Électronique &amp; IoT</li>
       </ul>
       <a class="btn" href="#contact">Me contacter</a>
     </div>
   </section>
 
-  <section class="band alt" id="projets">
+  <section class="band alt" id="experience">
     <div class="wrap">
-      <p class="eyebrow">Projets</p>
-      <h2>Ce que j'ai construit</h2>
-      <p class="lead">Chaque projet indique son statut réel. Les points à compléter sont signalés en orange.</p>
-
-      <div class="projects">
-        <article class="project">
-          <div class="shot shot-img"><img src="assets/sf-tableau.jpg" alt="Tableau de bord de Sama Facture" loading="lazy"></div>
-          <div class="body">
-            <div class="meta">
-              <span class="status wip">Prêt pour Google Play</span>
-              <span class="tag">Flutter</span>
-              <span class="tag">Android</span>
-            </div>
-            <h3>Sama Facture</h3>
-            <p>Application de facturation et de devis : création de factures proforma et de notes de débit, achat de packs de crédits, et profil d'entreprise (logo, NINEA, RCCM) qui apparaît sur les documents PDF.</p>
-            <p class="todo-note">À ajouter : date de publication sur Google Play, nombre de documents créés.</p>
-          </div>
+      <p class="eyebrow">Expérience</p>
+      <h2>Expérience professionnelle</h2>
+      <div class="jobs">
+        <article class="job">
+          <p class="when">Mai 2026 – présent</p>
+          <h3>Chef de ligne, étalonnage des compteurs prépayés</h3>
+          <p class="org">AMCO (sous licence Hexing)</p>
+          <ul>
+            <li>Supervision d'un banc d'étalonnage de 24 postes pour compteurs monophasés prépayés Woyofal.</li>
+            <li>Contrôle de la précision des compteurs avec une référence de mesure et un générateur de signaux, sur plusieurs niveaux de courant et facteurs de puissance.</li>
+            <li>Suivi des résultats d'étalonnage par numéro de série, dans le logiciel de l'atelier.</li>
+          </ul>
         </article>
-
-        <article class="project">
-          <div class="shot">Capture d'écran de l'application restaurant à ajouter</div>
-          <div class="body">
-            <div class="meta">
-              <span class="status wip">En développement</span>
-              <span class="tag">Flutter</span>
-              <span class="tag">Commande en ligne</span>
-            </div>
-            <h3>Application de commande pour restaurant</h3>
-            <p>Menu avec photos, panier avec options, suivi de commande et notifications pour le client. Un tableau de bord permet au restaurant de gérer son menu et ses commandes.</p>
-            <p class="todo-note">À ajouter : nom du restaurant partenaire, si un test réel a eu lieu.</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="shot warm">Capture d'écran de la boutique à ajouter</div>
-          <div class="body">
-            <div class="meta">
-              <span class="status wip">En cours</span>
-              <span class="tag">WordPress</span>
-              <span class="tag">WooCommerce</span>
-            </div>
-            <h3>Site e-commerce sur WordPress</h3>
-            <p>Boutique en ligne avec catalogue, panier, paiement et gestion des livraisons. Thème personnalisé, mise en cache et site optimisé pour mobile.</p>
-            <p class="todo-note">À ajouter : lien vers la boutique si elle est en ligne, moyens de paiement intégrés.</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="shot violet">Capture d'écran du site STE-INNOVATION à ajouter</div>
-          <div class="body">
-            <div class="meta">
-              <span class="status wip">Prêt, en attente de mise en ligne</span>
-              <span class="tag">HTML / CSS</span>
-              <span class="tag">Design responsive</span>
-            </div>
-            <h3>Site vitrine STE-INNOVATION</h3>
-            <p>Site de présentation d'une entreprise de transformation numérique : enjeux, solutions, méthode de travail, équipe et prise de contact. Mise en page adaptée au téléphone.</p>
-            <p class="todo-note">À ajouter : lien une fois le domaine steinnovation.sn en ligne.</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="shot shot-img"><img src="assets/fe-menu.jpg" alt="Menu de l'application Food Express / Ma Crème" loading="lazy"></div>
-          <div class="body">
-            <div class="meta">
-              <span class="status wip">Prototype, sans client</span>
-              <span class="tag">Application mobile</span>
-              <span class="tag">Logistique</span>
-            </div>
-            <h3>Food Express / Ma Crème</h3>
-            <p>Application mobile de commande : identification du client (service, bureau, étage), menu par catégories (desserts, plats du jour), panier et gestion des livraisons.</p>
-            <p class="todo-note">À ajouter : un test réel ou un premier client, si le projet avance.</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="shot shot-img"><img src="assets/samuk-boutique.jpg" alt="Page d'accueil de la boutique SAM-UK" loading="lazy"></div>
-          <div class="body">
-            <div class="meta">
-              <span class="status live">Projet remporté</span>
-              <span class="tag">Application mobile</span>
-              <span class="tag">E-commerce</span>
-            </div>
-            <h3>Boutique mobile SAM-UK</h3>
-            <p>Boutique mobile de matériel PVC, d'adduction d'eau et industriel : catalogue, recherche, panier, et module de facturation SAM-UK.</p>
-            <p class="todo-note">À ajouter : date de mise en service prévue, et lien de la boutique une fois en ligne.</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="shots3"><img src="assets/sd-accueil.jpg" alt="Écran d'accueil de l'application Sen Diabète" loading="lazy"><img src="assets/sd-seuils.jpg" alt="Seuils de référence de la glycémie" loading="lazy"><img src="assets/sd-nutrition.jpg" alt="Catalogue de plats sénégalais avec indice glycémique" loading="lazy"></div>
-          <div class="body">
-            <div class="meta">
-              <span class="status todo">Statut à confirmer</span>
-              <span class="tag">Application mobile</span>
-              <span class="tag">Santé</span>
-            </div>
-            <h3>Sen Diabète</h3>
-            <p>Application mobile de suivi du diabète : saisie de la glycémie et de la tension, seuils de référence, catalogue de plats sénégalais avec leur indice glycémique, carnet de contrôles et conseils IA.</p>
-            <p class="todo-note">À ajouter : statut réel, et validation des seuils et des conseils par un professionnel de santé.</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="shot violet">Visuel du projet à ajouter</div>
-          <div class="body">
-            <div class="meta">
-              <span class="status todo">Projet d'IA</span>
-              <span class="tag">NLP</span>
-              <span class="tag">Python</span>
-            </div>
-            <h3>Analyse de sentiments sur les réseaux sociaux</h3>
-            <p>Analyse de données issues des réseaux sociaux dans le contexte sénégalais, avec des techniques de traitement automatique du langage naturel.</p>
-            <p class="todo-note">À ajouter : jeu de données, méthode utilisée et résultats obtenus.</p>
-          </div>
-        </article>
-
-        <article class="project">
-          <div class="shot">Capture d'écran de Smart Green Dryer à ajouter</div>
-          <div class="body">
-            <div class="meta">
-              <span class="status todo">Statut à confirmer</span>
-              <span class="tag">Application mobile</span>
-              <span class="tag">Bluetooth</span>
-              <span class="tag">IoT</span>
-            </div>
-            <h3>Smart Green Dryer</h3>
-            <p>Application mobile connectée par Bluetooth pour le séchage des produits agricoles.</p>
-            <p class="todo-note">À ajouter : schéma du système et résultats des tests.</p>
-          </div>
+        <article class="job">
+          <p class="when">Cofondateur</p>
+          <h3>STE-INNOVATION</h3>
+          <p class="org">Transformation numérique, Sénégal</p>
+          <ul>
+            <li>Conception de solutions web, mobiles et d'intelligence artificielle pour les entreprises.</li>
+            <li>Projet remporté : boutique mobile et module de facturation pour SAM-UK.</li>
+            <li>Conception du site vitrine de l'entreprise (HTML, CSS, responsive).</li>
+          </ul>
         </article>
       </div>
     </div>
   </section>
 
-  <section class="band" id="competences">
+  <section class="band" id="projets">
+    <div class="wrap">
+      <p class="eyebrow">Projets</p>
+      <h2>Applications et outils</h2>
+      <div class="projects">
+
+        <article class="project">
+          <div class="shot-img"><img src="assets/sf-tableau.jpg" alt="Tableau de bord de Sama Facture" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="status wip">Prêt pour Google Play</span><span class="tag">Flutter</span><span class="tag">Android</span></div>
+            <h3>Sama Facture</h3>
+            <p>Application de facturation et de devis : factures proforma et notes de débit, achat de packs de crédits, et profil d'entreprise (logo, NINEA, RCCM) affiché sur les documents PDF. Première facture offerte à l'inscription.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot-img"><img src="assets/samuk-boutique.jpg" alt="Page d'accueil de la boutique SAM-UK" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="status live">Projet remporté</span><span class="tag">Application mobile</span><span class="tag">E-commerce</span></div>
+            <h3>Boutique mobile SAM-UK</h3>
+            <p>Boutique de matériel PVC, d'adduction d'eau et industriel, organisée par rayons, avec recherche, catalogue et panier. Module de facturation intégré : devis, factures et corbeille.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot-img"><img src="assets/fe-menu.jpg" alt="Menu de l'application Food Express / Ma Crème" loading="lazy"></div>
+          <div class="body">
+            <div class="meta"><span class="status wip">Prototype</span><span class="tag">Application mobile</span><span class="tag">Commande</span></div>
+            <h3>Food Express / Ma Crème</h3>
+            <p>Application de commande : identification du client (service, bureau, étage), menu par catégories (desserts, plats du jour), panier et gestion des livraisons.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shots3">
+            <img src="assets/sd-accueil.jpg" alt="Écran d'accueil de l'application Sen Diabète" loading="lazy">
+            <img src="assets/sd-seuils.jpg" alt="Seuils de référence de la glycémie" loading="lazy">
+            <img src="assets/sd-nutrition.jpg" alt="Catalogue de plats sénégalais avec indice glycémique" loading="lazy">
+          </div>
+          <div class="body">
+            <div class="meta"><span class="tag">Application mobile</span><span class="tag">Santé</span><span class="tag">IA</span></div>
+            <h3>Sen Diabète</h3>
+            <p>Application de suivi du diabète : saisie de la glycémie et de la tension, seuils de référence avec messages d'alerte, catalogue de plats sénégalais avec leur indice glycémique, carnet de contrôles avec rappels, et conseils IA.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot-text">NLP · Python</div>
+          <div class="body">
+            <div class="meta"><span class="tag">Traitement du langage naturel</span><span class="tag">Python</span></div>
+            <h3>Analyse de sentiments sur les réseaux sociaux</h3>
+            <p>Analyse des opinions exprimées sur les réseaux sociaux dans le contexte sénégalais, avec des techniques de traitement automatique du langage naturel.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot-text">Fiabilité</div>
+          <div class="body">
+            <div class="meta"><span class="tag">NLP</span><span class="tag">Scoring</span></div>
+            <h3>Prédiction de la fiabilité</h3>
+            <p>Système de notation et de prédiction de la fiabilité, basé sur le traitement automatique du langage naturel.</p>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="shot-text">Bluetooth</div>
+          <div class="body">
+            <div class="meta"><span class="tag">Application mobile</span><span class="tag">Bluetooth</span><span class="tag">IoT</span></div>
+            <h3>Smart Green Dryer</h3>
+            <p>Application mobile connectée par Bluetooth, destinée au séchage des produits agricoles.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="band alt" id="competences">
     <div class="wrap">
       <p class="eyebrow">Compétences</p>
       <h2>Ce que je maîtrise</h2>
       <div class="skills">
         <article class="card">
-          <h3>Mobile</h3>
+          <h3>Développement mobile</h3>
           <ul>
             <li>Flutter et Dart</li>
             <li>Android Studio et Android</li>
-            <li>Gestion d'état et architecture propre</li>
-            <li>Publication sur Google Play</li>
+            <li>Applications connectées (Bluetooth)</li>
           </ul>
         </article>
         <article class="card">
-          <h3>Web</h3>
+          <h3>Développement web</h3>
           <ul>
-            <li>WordPress et thèmes personnalisés</li>
-            <li>WooCommerce pour l'e-commerce</li>
-            <li>HTML, CSS et JavaScript</li>
-            <li>Sites responsive et optimisés</li>
+            <li>WordPress et WooCommerce</li>
+            <li>PHP, HTML et CSS</li>
+            <li>Flask, Django et Streamlit</li>
           </ul>
         </article>
         <article class="card">
-          <h3>IA et données</h3>
+          <h3>Intelligence artificielle et données</h3>
           <ul>
-            <li>Python et analyse de données</li>
-            <li>Apprentissage automatique</li>
-            <li>Intégration d'IA dans des applications</li>
+            <li>Machine Learning</li>
+            <li>Traitement automatique du langage naturel (NLP)</li>
+            <li>Vision par ordinateur et traitement d'image</li>
+            <li>Analyse de données et Business Intelligence</li>
+            <li>Python, R, Keras, TensorFlow</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Télédétection et SIG</h3>
+          <ul>
+            <li>QGIS, ArcGIS, Global Mapper</li>
+            <li>ENVI et Google Earth Pro</li>
+            <li>Cartographie et analyse spatiale</li>
+            <li>CROPWAT</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Électronique et IoT</h3>
+          <ul>
+            <li>Arduino et capteurs</li>
+            <li>Communication Bluetooth</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Bureautique et multimédia</h3>
+          <ul>
+            <li>Word, Excel, PowerPoint</li>
+            <li>Photoshop, Filmora, Capcut, InShot</li>
           </ul>
         </article>
       </div>
+
+      <h3 style="margin-top:48px;">Formation</h3>
+      <div class="edu">
+        <div>
+          <h3>Master en Intelligence Artificielle, UNCHK (2022–2024)</h3>
+          <p>Spécialisation : intelligence artificielle, analyse de données, web et mobile, machine learning, vision par ordinateur.</p>
+        </div>
+        <div>
+          <h3>Licence en Agrotic, Université du Sine Saloum (2019–2022, mention bien)</h3>
+          <p>Formation en énergies durables, Méckhé (2020). Baccalauréat scientifique, lycée Mourath Ndaw, Méckhé (2018).</p>
+        </div>
+      </div>
+
+      <h3 style="margin-top:40px;">Langues</h3>
+      <p class="lead" style="margin-top:10px;">Français : très bon niveau · Anglais : niveau intermédiaire · Wolof : langue maternelle</p>
     </div>
   </section>
 
-  <section class="band alt" id="contact">
+  <section class="band" id="contact">
     <div class="wrap">
       <p class="eyebrow">Contact</p>
       <h2>Travaillons ensemble</h2>
-      <p class="lead">Vous avez un projet de site, d'application ou d'outil ? Écrivez-moi, je vous répondrai rapidement.</p>
+      <p class="lead">Vous avez un projet d'application, de site, de données ou d'IA ? Écrivez-moi.</p>
       <div class="contact-box">
-        <div>
-          <span>E-mail</span>
-          <b>bms.dev.ia@gmail.com</b>
-        </div>
-        <div>
-          <span>Téléphone</span>
-          <b>+221 77 594 57 48</b>
-        </div>
-        <div>
-          <span>LinkedIn ou GitHub</span>
-          <b>linkedin.com/in/baye-mor-sall-b353a7215</b>
-        </div>
+        <div><span>E-mail</span><b>bms.dev.ia@gmail.com</b></div>
+        <div><span>Téléphone</span><b>+221 77 594 57 48</b></div>
+        <div><span>LinkedIn</span><b>linkedin.com/in/baye-mor-sall-b353a7215</b></div>
+        <div><span>Localisation</span><b>Diamniadio, Dakar, Sénégal</b></div>
       </div>
     </div>
   </section>
@@ -372,7 +355,9 @@ footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; g
 
 <footer>
   <div class="wrap">
-    <span>Portfolio · Développeur web, mobile et IA</span>
+    <span>Baye Mor Sall · Ingénieur IA, développeur web et mobile</span>
     <span>Dakar, Sénégal</span>
   </div>
 </footer>
+
+</body></html>
